@@ -19,6 +19,8 @@ Steps
    1. Sample Layout Templates [here](https://drive.google.com/drive/folders/1NZBLc_TS4bfiNILeDy6XJVIVCrrlWn6x?usp=sharing)
 1. Create Spatial Map Series 
    1. Layout Tab > Layout Pane > Map Series Block
-   1. See here for more detailed instructions on managing layout elements
-![](https://drive.google.com/file/d/1tftbXcDldQaDuyOSBNTovMEXU3Mo1qUI/view?usp=sharing)
+   1. See [here](https://pro.arcgis.com/en/pro-app/2.7/help/layouts/map-series-tutorial.htm) for more detailed instructions on managing layout elements
+
+![](https://drive.google.com/uc?id=1opZmlckVUywAWK0oWSF6CEiYoigqzsNB)
+
 
