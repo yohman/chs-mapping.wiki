@@ -21,6 +21,6 @@ Steps
    1. Layout Tab > Layout Pane > Map Series Block
    1. See [here](https://pro.arcgis.com/en/pro-app/2.7/help/layouts/map-series-tutorial.htm) for more detailed instructions on managing layout elements
 
-![](https://drive.google.com/uc?id=1opZmlckVUywAWK0oWSF6CEiYoigqzsNB)
+![](https://drive.google.com/uc?id=1nQoJZzpgmEhRaTUuOaEeIJjul0I4XR0P)
 
 
