@@ -51,13 +51,19 @@ Welcome to the CHS Mapping Automation wiki!
   * You can filter using that specific column then unjoin/delete that specific column after
 
  ## Useful Links
-Creating Map Series on ArcPro:
-* https://pro.arcgis.com/en/pro-app/2.7/help/layouts/map-series-tutorial.htm
-* https://pro.arcgis.com/en/pro-app/2.7/help/layouts/map-series.htm
-* https://pro.arcgis.com/en/pro-app/2.7/help/layouts/export-options.htm
+* Data mastersheet: 
+  * https://docs.google.com/spreadsheets/d/1A1TJRyiQTEN4eM5V9BLgXwrpNSCkKjue64TyYgJtxxM/edit#gid=1680290540
 
-Online map version: 
-* https://yohman.github.io/chs-mapping/web/
+* Master shapefile:
+  * https://drive.google.com/file/d/18wUTs4e16D0qIC6wR7TOixzKaOM01tOe/view?usp=sharing
+
+* Online map version:
+  * https://yohman.github.io/chs-mapping/web/
+
+* Creating Map Series on ArcPro:
+  * https://pro.arcgis.com/en/pro-app/2.7/help/layouts/map-series-tutorial.htm
+  * https://pro.arcgis.com/en/pro-app/2.7/help/layouts/map-series.htm
+  * https://pro.arcgis.com/en/pro-app/2.7/help/layouts/export-options.htm
 
 
 [Go to Top](#steps)
