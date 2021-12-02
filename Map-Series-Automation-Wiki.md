@@ -2,17 +2,7 @@ Welcome to the CHS Mapping Automation wiki!
 
 # Map Series Documentation
 
-## Useful Links
-Creating Map Series on ArcPro:
-* https://pro.arcgis.com/en/pro-app/2.7/help/layouts/map-series-tutorial.htm
-* https://pro.arcgis.com/en/pro-app/2.7/help/layouts/map-series.htm
-* https://pro.arcgis.com/en/pro-app/2.7/help/layouts/export-options.htm
-
-Online map version: 
-* https://yohman.github.io/chs-mapping/web/
-
  ## Steps
-Steps
 1. Upload all spreadsheets, shapefiles, and basemaps into ArcPro
 1. Join, filter, and analyze data based on project’s needs
 1. Create layout template
@@ -21,7 +11,7 @@ Steps
    1. Layout Tab > Layout Pane > Map Series Block
    1. See [here](https://pro.arcgis.com/en/pro-app/2.7/help/layouts/map-series-tutorial.htm) for more detailed instructions on managing layout elements
 
-![](https://drive.google.com/uc?id=1nQoJZzpgmEhRaTUuOaEeIJjul0I4XR0P)
+![Creating Spatial Map Series](https://drive.google.com/uc?id=1nQoJZzpgmEhRaTUuOaEeIJjul0I4XR0P)
 
 1. Enable “Page Query” to filter-out features that are not selected by the Map Series function
    1. Right-click layer being used
@@ -29,8 +19,8 @@ Steps
    1. Click the drop-down menu and select field to match the Spatial Map Series field
    1. Select “Match”
    1. Click “OK”
-   1. Repeat steps a-b and check if the selected options were saved
-   1. Sometimes the setting doesn’t get saved. In these cases just repeat steps a-d until the settings are saved.
+   1. Repeat steps i-ii and check if the selected options were saved
+   1. Sometimes the setting doesn’t get saved. In these cases just repeat steps i-iv until the settings are saved.
 
 ![](https://drive.google.com/uc?id=1TXWDjDaxFuvUT8duZLHZdOw2sSGpvxha)
 
@@ -62,7 +52,14 @@ Steps
 * Potential solutions
   * You can filter using that specific column then unjoin/delete that specific column after
 
+## Useful Links
+Creating Map Series on ArcPro:
+* https://pro.arcgis.com/en/pro-app/2.7/help/layouts/map-series-tutorial.htm
+* https://pro.arcgis.com/en/pro-app/2.7/help/layouts/map-series.htm
+* https://pro.arcgis.com/en/pro-app/2.7/help/layouts/export-options.htm
 
+Online map version: 
+* https://yohman.github.io/chs-mapping/web/
 
 
 
