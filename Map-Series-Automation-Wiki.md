@@ -59,5 +59,6 @@ Creating Map Series on ArcPro:
 Online map version: 
 * https://yohman.github.io/chs-mapping/web/
 
+[Go to Top](#steps)
 
 
