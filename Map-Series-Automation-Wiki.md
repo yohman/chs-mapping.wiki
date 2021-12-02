@@ -4,7 +4,7 @@ Welcome to the CHS Mapping Automation wiki!
 1. Upload all spreadsheets, shapefiles, and basemaps into ArcPro
 2. Join, filter, and analyze data based on project’s needs
 3. Create layout template
-   1. Sample Layout Templates [here](https://drive.google.com/drive/folders/1NZBLc_TS4bfiNILeDy6XJVIVCrrlWn6x?usp=sharing)
+   1. Sample layout templates [here](https://drive.google.com/drive/folders/1NZBLc_TS4bfiNILeDy6XJVIVCrrlWn6x?usp=sharing)
 4. Create Spatial Map Series 
    1. Layout Tab > Layout Pane > Map Series Block
    2. See [here](https://pro.arcgis.com/en/pro-app/2.7/help/layouts/map-series-tutorial.htm) for more detailed instructions on managing layout elements
