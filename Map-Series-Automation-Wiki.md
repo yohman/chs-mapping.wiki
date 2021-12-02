@@ -1,7 +1,5 @@
 Welcome to the CHS Mapping Automation wiki!
 
-# Map Series Documentation
-
  ## Steps
 1. Upload all spreadsheets, shapefiles, and basemaps into ArcPro
 1. Join, filter, and analyze data based on project’s needs
@@ -52,7 +50,7 @@ Welcome to the CHS Mapping Automation wiki!
 * Potential solutions
   * You can filter using that specific column then unjoin/delete that specific column after
 
-## Useful Links
+ ## Useful Links
 Creating Map Series on ArcPro:
 * https://pro.arcgis.com/en/pro-app/2.7/help/layouts/map-series-tutorial.htm
 * https://pro.arcgis.com/en/pro-app/2.7/help/layouts/map-series.htm
